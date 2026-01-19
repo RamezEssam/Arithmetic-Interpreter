@@ -15,7 +15,7 @@ A minimal cross-platform arithmetic interpreter for evaluating arithmetic expres
 ### Windows
 1. install MinGW64 (https://www.mingw-w64.org/)
 2. using MinGw64 terminal:
-	1. `cd Regex/`
+	1. `cd Arithmetic-Interpreter/`
 	2. `make`
 	
 
